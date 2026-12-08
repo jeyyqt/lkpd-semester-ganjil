@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan5</title>
+</head>
+<body>
+    <script>
+        let namahari =Number(prompt('Masukkan kode hari')) 
+
+        switch(namahari) {
+        case 1 :
+            namahari = 'senin'
+            break;
+        case 2 :
+            namahari = 'selasa'
+            break;
+        case 3 : 
+            namahari = 'rabu'
+            break;
+        case 4 :
+            namahari = 'kamis'
+            break;
+        case 5 :
+            namahari = 'jumat'
+            break;
+        case 6 :
+            namahari = 'sabtu'
+            break;
+        case 7 :
+            namahari = 'minggu'
+            break
+        default :
+            namahari = 'hari tidak valid'
+        }
+
+        alert(namahari)
+
+        let rolelogin =Number(prompt('Masukkan kode role anda')) 
+
+        switch(rolelogin) {
+            case 1 : 
+                rolelogin = 'admin'
+                break;
+            case 2 : 
+                rolelogin = 'guru'
+                break;
+            case 3 : 
+                rolelogin = 'siswa'
+                break;
+            default : 
+                rolelogin = 'Role tidak di kenali'
+        }
+
+        alert(rolelogin)
+
+        let kodejurusan =Number(prompt('Masukkan kode jurusan anda'))
+
+        switch(kodejurusan){
+            case 1 : 
+                kodejurusan = 'PPLG'
+                break;
+            case 2 : 
+                kodejurusan = 'TJKT'
+                break;
+            case 3 :
+                kodejurusan = 'DKV'
+                break;
+            default : 
+                kodejurusan = 'Kode salah'
+
+        }
+        alert (kodejurusan)
+
+        let tarifparkir = prompt('Masukkan tarif parkir anda')
+
+        switch(tarifparkir) {
+            case 'sepeda': 
+                tarifparkir = 'Rp.1000'
+                break;
+            case 'motor': 
+                tarifparkir = 'Rp.2000'
+                break;
+            case 'mobil' : 
+                tarifparkir = 'Rp.5000'
+                break;
+            default : 
+                tarifparkir = "Kendaraan tidak di kenali"
+        }
+
+        alert(tarifparkir)
+
+
+
+    </script>
+    
+</body>
+</html>

@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>lkpd6</title>
+  </head>
+  <body>
+    <script>
+      //   ======== nomer 1 =======
+      function menghitungnilai() {
+        try {
+          for (let i = 1; i <= 15; i++) {
+            let matematika = Number(prompt(`Masukkan nilai mtk anda:`));
+            let indo = Number(prompt(`Masukkan nilai indonesia anda:`));
+            let inggris = Number(prompt(`Masukkan nilai inggris anda:`));
+            let dpk = Number(prompt(`Masukkan nilai dpk anda:`));
+            let agama = Number(prompt(`Masukkan nilai agama anda`));
+            let kehadiran = Number(prompt(`Masukkan angka kehadiran anda`));
+            if (isNaN(fahrenheit)) {
+              throw new Error("Input harus berupa angka!");
+            }
+
+            let total = matematika + indo + inggris + dpk + agama + kehadiran;
+            let ratarata = total / 5;
+
+            if (total > 475 && kehadiran == 100) {
+              alert(`=====SELAMAT ANDA MURID JUARA=====`);
+            } else {
+              alert(`Bukan murid juara tetap semangat`);
+            }
+          }
+        } catch (err) {
+          alert("yang di masukkan harus angka!");
+        } finally {
+          alert("program telah selesai di jalankan");
+        }
+      }
+      menghitungnilai();
+
+      //======= nomer 2 ========
+      
+function ayam() {
+  try {
+    let vip = Number(prompt("Membeli Tiket VIP sejumlah:"));
+    let eksekutif = Number(prompt("Membeli Tiket Eksekutif sejumlah:"));
+    let ekonomi = Number(prompt("Membeli Tiket Ekonomi sejumlah:"));
+
+    // Validasi input
+    if (
+      isNaN(vip) || isNaN(eksekutif) || isNaN(ekonomi)
+    ) {
+      throw new Error("Input harus berupa angka!");
+    }
+
+    if (vip < 0 || eksekutif < 0 || ekonomi < 0) {
+      throw new Error("Jumlah tiket tidak boleh negatif!");
+    }
+
+    let untungVIP = 5;
+    if (vip >= 35) {
+      untungVIP = 25;
+    } else if (vip >= 20) {
+      untungVIP = 15;
+    }
+
+    let untungEksekutif = 2;
+    if (eksekutif >= 40) {
+      untungEksekutif = 20;
+    } else if (eksekutif >= 20) {
+      untungEksekutif = 10;
+    }
+
+    let hasilVIP = (vip * 100000 * untungVIP) / 100;
+    let hasilEksekutif = (eksekutif * 75000 * untungEksekutif) / 100;
+    let hasilEkonomi = (ekonomi * 50000 * 7) / 100;
+
+    let totalTiket = vip + eksekutif + ekonomi;
+    let totalUntung = hasilVIP + hasilEksekutif + hasilEkonomi;
+
+    alert(
+      "Untung VIP: Rp." + hasilVIP +
+      "\nUntung Eksekutif: Rp." + hasilEksekutif +
+      "\nUntung Ekonomi: Rp." + hasilEkonomi +
+      "\nTotal tiket: " + totalTiket +
+      "\nTotal keuntungan: Rp." + totalUntung
+    );
+
+  } catch (error) {
+    alert("Terjadi Kesalahan: " + error.message);
+  } finally {
+    console.log("Program selesai dijalankan!");
+  }
+}
+
+ayam();
+
+    </script>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PPDB</title>
+  </head>
+  <body>
+    <script>
+      //soal ppdb
+      let jalurRapot = 50;
+      let jalurPrestasi = 85;
+      let numerasi = 50;
+      let testJurusan = 85;
+      let tahunKedua = true;
+      //let neneknya//
+      if (jalurRapot >= 85) {
+        //parameter
+        console.log("selamat masuk jalur rapot");
+        //if ibunya
+        if (numerasi >= 75) {
+          console.log("lulus numerasi, lanjut test jurusan");
+          //if anaknya
+          if (testJurusan >= 85) {
+            console.log("selamat anda masuk ke jurusan pplg");
+          } else {
+            console.log("mohon maaaf anda tidak di terima di jurusan pplg");
+          }
+        } else {
+          console.log("gagal test numerasi, coba lagi!! ");
+        }
+      } else if (jalurPrestasi > 75 && jalurPrestasi <= 85) {
+        console.log("selamat masuk jalur prestasi");
+        if (numerasi >= 75) {
+          console.log("Selamat anda masuk jurusan pplg");
+          if (testJurusan >= 85) {
+            console.log("selamat anda masuk jurusan pplg");
+          } else {
+            console.log("mohon maaf anda tidak di terima di jurusan pplg");
+          }
+        } else {
+          console.log("gagal test numerasi, coba lagi!!");
+        }
+      } else {
+        console.log("mohon maaaf anda belum di terima");
+      }
+      if (tahunKedua == true) {
+        console.log("silahkan coba tahun kedua");
+      } else {
+        console.log("tidak bisa coba tahun kedua");
+      }
+    </script>
+  </body>
+</html>

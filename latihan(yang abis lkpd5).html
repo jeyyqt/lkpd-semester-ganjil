@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+      //no 1//
+      function saklar (){
+          let saklar = Number(prompt('Masukkan angka anda'))
+              if (saklar == 0){
+                  console.log('saklar mati')
+                  alert('saklar mati')
+              }if(saklar == 1){
+                  console.log('saklar nyala')
+                  alert('saklar nyala')
+              }else{
+                  alert('EROR TIDAK SESUAI')
+              }
+      }
+      saklar()
+
+      //no 2//
+              function tipex() {
+          let total = 0;
+          for (let i = 1; i <= 3; i++) {
+              let barang = Number(prompt("Masukan harga:"));
+              total += barang;
+          }
+
+          let diskon = 0.1;
+          let setelahDiskon = total - (total * diskon);
+
+          if (total > 100000) {
+              alert("Selamat! Kamu mendapatkan diskon 10%\nHarga yang harus kamu bayar adalah: " + setelahDiskon);
+          } else {
+              alert("Maaf, kamu tidak dapat diskon\nHarga yang harus kamu bayar adalah: " + total);
+          }
+      }
+      tipex();
+    </script>
+  </body>
+</html>

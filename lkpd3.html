@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <script>
+        let berat = Number(prompt('Masukkan berat buah (Kg)'))
+        function hargaBuah(berat) {
+            let hargapergram = 500;
+            let totalharga = berat * hargapergram * 10
+            let diskon = totalharga * 0.05
+            let hargasetelahdiskon = totalharga - diskon
+        }
+    </script>
+    <script>
+        let bilangan = Number(prompt('Masukkan bilangan bulat: '))
+        function hitung(a){
+            let satuan = a % 10 
+            let puluhan = Math.floor((a % 100)/ 10)
+            let ratusan = Math.floor((a % 1000)/100)
+            alert(`
+        satuan: ${satuan}
+        puluhan: ${puluhan}
+        ratusan: ${ratusan}
+                `)
+        }
+        try {
+            alert('Bilangan anda ' + ratusan + puluhan + ratusan)
+        }catch(err) {
+            alert('ada yang salah! \n ' + err.name + " " + err.massage);
+        }finally {
+            alert('Terimakasih telah menggunakan web kami')
+        }
+    </script>
+    <script>
+      function fahrenheit() {
+        try {
+          let fahrenheit = parseFloat(
+            prompt("Masukkan suhu dalam Fahrenheit:"),
+          );
+
+          // Validasi input
+          if (isNaN(fahrenheit)) {
+            throw new Error("Input harus berupa angka!");
+          }
+
+          let celsius = ((fahrenheit - 32) * 5) / 9;
+          let suhu;
+
+          if (fahrenheit > 300) {
+            suhu = "Panas";
+          } else if (fahrenheit < 250) {
+            suhu = "Dingin";
+          } else {
+            suhu = "Normal";
+          }
+
+          alert(`Suhu dalam Fahrenheit: ${fahrenheit}°F
+                Suhu dalam Celsius: ${celsius.toFixed(2)}°C
+                Kondisi suhu: ${suhu}`);
+        } catch (error) {
+          alert("Terjadi kesalahan: " + error.message);
+        } finally {
+          console.log("Program konversi suhu selesai dijalankan.");
+        }
+      }
+
+      fahrenheit();
+    </script>
+  </body>
+</html>

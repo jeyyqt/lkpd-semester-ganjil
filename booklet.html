@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Booklet</title>
+  </head>
+  <body>
+    <script>
+      let jam = Number(prompt("Masukkan jam:"));
+      let menit = Number(prompt("Masukkan menit:"));
+
+      if (jam >= 8 && jam <= 15 && jam < 15 && menit <= 59) {
+        let nama = prompt("Masukkan nama kamu: ");
+        let nis = Number("Masukkan NIS: ");
+        let rombel = prompt("Kamu rombel apa?:");
+        let jenislaptop = prompt("Kamu mau laptop jenis apa:");
+        if (nama != "" && nis != "" && rombel != "" && jenislaptop != "") {
+          let kartu = prompt("Kartu:");
+          let bkp = prompt("BKP:");
+          if (kartu == "Ya" || bkp == "Ya") {
+            alert(
+              "========Peminjaman laptop========" +
+                "\n" +
+                "nama kamu: " +
+                nama +
+                "\n" +
+                "NIS kamu: " +
+                nis +
+                "\n" +
+                "rombel kamu: " +
+                rombel +
+                "\n" +
+                "jenis laptop : " +
+                jenislaptop +
+                "\n",
+            );
+          } else {
+            alert("Gabole pinjam");
+          }
+        } else {
+          alert("Data belum lengkap");
+        }
+      } else {
+        alert("Bukan waktunya");
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan Looping JavaScript</title>
+</head>
+<body>
+
+<script>
+
+// NO 1
+// FOR
+function nama() {
+    for (let a = 1; a < 50; a++) {
+        console.log(`Tampil angka ${a}`);
+    }
+}
+nama();
+
+
+// WHILE
+function angka() {
+    let b = 1;
+
+    while (b < 20) {
+        b++;
+        console.log(`Tampilkan angka ${b}`);
+    }
+}
+angka();
+
+
+// DO WHILE
+function namaC() {
+    let c = 1;
+
+    do {
+        console.log(`Tampilkan c ${c}`);
+        c++;
+    } while (c < 20);
+}
+namaC();
+
+
+// NO 2
+// FOR
+function roti() {
+    for (let f = 1; f <= 50; f++) {
+        if (f % 2 == 0) {
+            console.log(`Genap ${f}`);
+        } else {
+            console.log(`Ganjil ${f}`);
+        }
+    }
+}
+roti();
+
+
+// WHILE
+function baru() {
+    let angka = 0;
+
+    while (angka < 50) {
+        angka++;
+
+        if (angka % 2 != 0) {
+            console.log(`Ganjil ${angka}`);
+        } else {
+            console.log(`Genap ${angka}`);
+        }
+    }
+}
+baru();
+
+
+// DO WHILE
+function makanan() {
+    let donat = 0;
+
+    do {
+        donat++;
+
+        if (donat % 2 != 0) {
+            console.log(`Ganjil donat ${donat}`);
+        } else {
+            console.log(`Genap donat ${donat}`);
+        }
+
+    } while (donat < 50);
+}
+makanan();
+
+
+// TUGAS TAHUN KABISAT
+
+
+</script>
+
+</body>
+</html>
+```
